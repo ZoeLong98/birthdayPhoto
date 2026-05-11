@@ -1,0 +1,25 @@
+.hb-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: nowrap;
+}
+
+.hb-row img {
+  flex: 1;
+  min-width: 0;
+  width: 0;
+  height: auto;
+  margin-left: -0.8%;
+}
+
+.hb-row img:first-child {
+  margin-left: 0;
+}
+
+.hb-row--happy    { width: 37.5vw; }
+.hb-row--birthday { width: 60vw; }
+
+@media (max-width: 768px) {
+  .hb-row--happy    { width: 50vw; }
+  .hb-row--birthday { width: 80vw; }
+}

@@ -1,0 +1,66 @@
+.landing-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.landing-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem 1.5rem;
+}
+
+/* Name section */
+.to-name {
+  font-size: clamp(1.8rem, 6vw, 3.5rem);
+  font-weight: 900;
+  color: #fff;
+  text-shadow: 0 0 20px #ff6bb5, 0 2px 4px rgba(0,0,0,0.4);
+  margin: 0;
+  letter-spacing: 0.05em;
+}
+
+.age-text {
+  font-size: clamp(1rem, 3vw, 1.4rem);
+  color: #ffe066;
+  margin: 0.3rem 0 0;
+  font-weight: 600;
+}
+
+.birthday-text {
+  font-size: clamp(0.9rem, 2.5vw, 1.2rem);
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0.2rem 0 0;
+}
+
+.name-section {
+  text-align: center;
+}
+
+/* Take photo button */
+.photo-btn {
+  background: #000;
+  border: none;
+  border-radius: 50px;
+  padding: 0.9rem 2.5rem;
+  font-size: clamp(1rem, 3vw, 1.3rem);
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+  margin-top: 1rem;
+}
+
+.photo-btn:hover {
+  opacity: 0.75;
+}
+
+.photo-btn:active {
+  opacity: 0.6;
+}
+
